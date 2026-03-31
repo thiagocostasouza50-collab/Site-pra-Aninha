@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #fce4ec; /* Um rosinha claro para o tema */
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cabecalho-amor {
+    display: flex;
+    flex-direction: column; /* Coloca o cupido abaixo do texto */
+    align-items: center; /* Centraliza tudo */
+    margin-bottom: 30px; /* Dá espaço para o Spotify */
+}
+
+.titulo-romantico {
+    font-family: 'Dancing Script', cursive; /* A fonte romântica */
+    color: #d32f2f; /* Um vermelho paixão bonito */
+    font-size: 3rem; /* Tamanho grande. Use 'rem' para responsividade */
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1); /* Sombra leve para destacar */
+}
+
+.gif-cupido {
+    width: 150px; /* Tamanho do cupido no PC */
+    height: auto;
+    /* Remove sombras ou bordas que definimos para as outras fotos lá embaixo */
+    border-radius: 0; 
+    box-shadow: none;
+    margin-bottom: 0;
+}
+
+/* Container do Spotify (para não ficar colado nas fotos) */
+iframe {
+    margin-bottom: 30px;
+    max-width: 600px; /* Limita a largura no PC para não ficar gigante */
+}
+
+/* Estilo das Fotos */
+img {
+    /* Faz a foto ocupar 100% da largura disponível, mas sem estourar o tamanho real */
+    width: 100%; 
+    max-width: 500px; /* Define um tamanho máximo legal para não pixelar */
+    height: auto;     /* Mantém a proporção da foto (não achata) */
+    
+    border-radius: 15px; /* Bordas arredondadas ficam mais modernas */
+    margin-bottom: 20px; /* Espaço entre uma foto e outra */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra leve para dar profundidade */
+    
+    transition: transform 0.3s; /* Efeito suave ao tocar/passar o mouse */
+}
+
+/* Efeito ao passar o mouse (opcional) */
+img:hover {
+    transform: scale(1.02);
+}
+p {
+    width: 80%;
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 12px;
+
+    background: rgba(255, 255, 255, 0.4); /* branco transparente */
+    backdrop-filter: blur(8px);
+
+    color: #5a3e4d; /* rosinha escuro elegante */
+    font-size: 18px;
+    text-align: center;
+
+    border-radius: 20px;
+
+    border: 1px solid rgba(255,255,255,0.6);
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
